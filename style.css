@@ -429,3 +429,21 @@ html.loading{overflow:hidden}
  .js .loader{transition:opacity .4s!important}
  .loader.out{transform:none;opacity:0}
 }
+
+/* ===== fixes ===== */
+
+/* menu + lightbox: let the panel shrink to the screen width */
+.modal,.lb{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+.panel{min-width:0}
+.tabs{min-width:0;max-width:100%}
+.it>div:first-child{flex:0 1 auto;min-width:0;overflow-wrap:anywhere}
+
+/* photo reveal: the arch stays visible, the photo inside wipes up */
+.js .rv[data-rv=arch]{clip-path:none;transition:none}
+.js .rv[data-rv=arch].in{clip-path:none}
+.js .rv[data-rv=arch]:not(.in){background:rgba(239,230,214,.1)}
+.js .rv[data-rv=arch] img{clip-path:inset(100% 0 0 0);transform:scale(1.25);transition:clip-path 1.2s cubic-bezier(.7,0,.2,1) calc(var(--i,0)*.15s),transform 1.6s cubic-bezier(.2,.7,.2,1) calc(var(--i,0)*.15s)}
+.js .rv[data-rv=arch].in img{clip-path:inset(0);transform:none}
+@media(prefers-reduced-motion:reduce){
+ .js .rv[data-rv=arch] img{clip-path:none!important;transform:none!important;transition:none!important}
+}
