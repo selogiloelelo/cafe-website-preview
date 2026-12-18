@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#cbb89d">
+<meta name="description" content="Good coffee, beautiful moments and something delicious in Rosebank, Johannesburg.">
+<title>Gardens Cafe | Rosebank</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js','loading')</script>
+<script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="loader" id="loader" role="status" aria-live="polite">
+  <span class="sr-only">Loading Gardens Cafe</span>
+  <div class="ld-stage" aria-hidden="true">
+    <div class="ld-scene">
+      <div class="ld-ring a"><i class="ld-leaf" style="--i:0"></i><i class="ld-leaf" style="--i:1"></i><i class="ld-leaf" style="--i:2"></i><i class="ld-leaf" style="--i:3"></i><i class="ld-leaf" style="--i:4"></i><i class="ld-leaf" style="--i:5"></i><i class="ld-leaf" style="--i:6"></i><i class="ld-leaf" style="--i:7"></i><i class="ld-leaf" style="--i:8"></i><i class="ld-leaf" style="--i:9"></i></div>
+      <div class="ld-ring b"><i class="ld-leaf" style="--i:0"></i><i class="ld-leaf" style="--i:1"></i><i class="ld-leaf" style="--i:2"></i><i class="ld-leaf" style="--i:3"></i><i class="ld-leaf" style="--i:4"></i><i class="ld-leaf" style="--i:5"></i><i class="ld-leaf" style="--i:6"></i></div>
+      <div class="ld-coin">
+        <i style="--z:-3"></i><i style="--z:-2"></i><i style="--z:-1"></i><i style="--z:0"></i><i style="--z:1"></i><i style="--z:2"></i><i style="--z:3"></i>
+        <b class="f">GC</b><b class="k">GC</b>
+      </div>
+    </div>
+  </div>
+  <p class="ld-word" aria-hidden="true">Gardens <em>Cafe</em></p>
+  <div class="ld-bar" aria-hidden="true"><i id="ldBar"></i></div>
+</div>
+
+<a class="skip" href="#top">Skip to main content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="leaf"><path d="M0 0C14-20 52-22 78 0C52 22 14 20 0 0Z"/><path d="M4 0H68"/></g>
+
+    <g id="branch">
+      <path d="M100 420C92 330 112 250 98 170C88 110 104 60 100 10"/>
+      <use href="#leaf" transform="translate(96 360) rotate(-35) scale(.8)"/>
+      <use href="#leaf" transform="translate(95 330) rotate(-145) scale(.8)"/>
+      <use href="#leaf" transform="translate(100 290) rotate(-40)"/>
+      <use href="#leaf" transform="translate(106 255) rotate(-140)"/>
+      <use href="#leaf" transform="translate(106 215) rotate(-42)"/>
+      <use href="#leaf" transform="translate(100 185) rotate(-138)"/>
+      <use href="#leaf" transform="translate(94 140) rotate(-45) scale(.85)"/>
+      <use href="#leaf" transform="translate(96 110) rotate(-135) scale(.85)"/>
+      <use href="#leaf" transform="translate(102 70) rotate(-50) scale(.65)"/>
+      <use href="#leaf" transform="translate(101 45) rotate(-130) scale(.65)"/>
+      <use href="#leaf" transform="translate(100 10) rotate(-90) scale(.6)"/>
+    </g>
+
+    <g id="bigleaf">
+      <path d="M80 250C10 190 10 70 80 8C150 70 150 190 80 250Z"/>
+      <path d="M80 250V20"/>
+      <path d="M80 210L40 175M80 210L120 175M80 170L32 130M80 170L128 130M80 130L36 90M80 130L124 90M80 90L52 55M80 90L108 55"/>
+    </g>
+  </defs>
+</svg>
+
+<header>
+  <a class="logo" href="#top">Gardens Cafe</a>
+  <button class="burger" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav"><span aria-hidden="true">≡</span></button>
+  <nav id="nav" aria-label="Main">
+    <a href="#story">Story</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a>
+  </nav>
+</header>
+
+<main id="top" tabindex="-1">
+  <section class="hero" aria-labelledby="hero-title">
+    <canvas id="water" aria-hidden="true"></canvas>
+    <div class="leafshade" aria-hidden="true"></div>
+    <div class="glow" aria-hidden="true"></div>
+    <p class="bigword lyr" style="--d:-12;--s:60" aria-hidden="true">Gardens</p>
+    <svg class="deco d-h1 lyr" style="--d:-8;--s:30" viewBox="0 0 200 420" aria-hidden="true" focusable="false"><use href="#branch"/></svg>
+    <svg class="deco d-h2 lyr" style="--d:-14;--s:20" viewBox="0 0 160 260" aria-hidden="true" focusable="false"><use href="#bigleaf"/></svg>
+    <svg class="deco fg f-1 lyr" style="--d:30;--s:-90" viewBox="0 0 200 420" aria-hidden="true" focusable="false"><use href="#branch"/></svg>
+    <svg class="deco fg f-2 lyr" style="--d:38;--s:-70" viewBox="0 0 160 260" aria-hidden="true" focusable="false"><use href="#bigleaf"/></svg>
+    <div class="hero-l lyr" style="--d:4">
+      <h1 id="hero-title">Gardens<em>Cafe</em></h1>
+      <p class="rv" style="--i:4">Your favourite corner for good coffee, beautiful moments and something delicious.</p>
+    </div>
+    <div class="ring lyr rv" data-rv="rise" style="--d:10;--s:-20;--i:2">
+      <div class="halo" aria-hidden="true"></div>
+      <div class="arch"><img src="images/hero.jpg" alt="Gardens Cafe interior"></div>
+      <div class="badge-spin lyr" style="--d:14" aria-hidden="true">
+        <svg viewBox="0 0 100 100" focusable="false">
+          <defs><path id="bp" d="M50 50m-37 0a37 37 0 1 1 74 0a37 37 0 1 1-74 0"/></defs>
+          <g class="ring-text"><text><textPath href="#bp" textLength="228" lengthAdjust="spacing">Coffee · Food · Company ·</textPath></text></g>
+          <use class="lf" href="#leaf" transform="translate(28 52) rotate(-30) scale(.58)"/>
+        </svg>
+      </div>
+    </div>
+    <div class="hero-r">
+      <p class="small rv" style="--i:5">Rosebank, Johannesburg</p>
+      <p class="rv" style="--i:6">Coffee, food and good company, every day except Monday.</p>
+      <a class="btn" href="#menu">Explore the menu</a>
+    </div>
+  </section>
+
+  <section class="sec story on-dark" id="story" aria-labelledby="story-title">
+    <div class="wrap story-grid">
+      <div class="rv" data-rv="left">
+        <p class="small">A table for everyone</p>
+        <h2 id="story-title">Made with care.<br><em>Shared with joy.</em></h2>
+        <p>We believe the best meals are about more than what is on the plate. They are about the people around the table, the stories shared and the little details that make you feel at home.</p>
+        <a class="btn" href="#gallery">See the gallery</a>
+      </div>
+      <div class="pair" data-stagger>
+        <div class="arch rv" data-rv="arch"><img src="images/story1.jpg" alt="Warmly lit dining room prepared for guests" loading="lazy"></div>
+        <div class="arch rv" data-rv="arch"><img src="images/story2.jpg" alt="Friends enjoying a meal together" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec menu" id="menu" aria-labelledby="menu-title">
+    <svg class="deco d-m1" viewBox="0 0 200 420" aria-hidden="true" focusable="false"><use href="#branch"/></svg>
+    <svg class="deco d-m2" viewBox="0 0 200 420" aria-hidden="true" focusable="false"><use href="#branch"/></svg>
+    <div class="wrap">
+      <p class="small rv">Something delicious</p>
+      <h2 id="menu-title">A menu to <em>make a moment.</em></h2>
+      <p class="lead rv">Fresh ideas, familiar favourites and a few lovely surprises. Choose a category to open the full list.</p>
+      <div class="cards" data-stagger>
+        <button class="card rv" type="button" data-menu="hot" aria-haspopup="dialog"><div class="arch"><img src="images/matcha.jpg" alt="" loading="lazy"></div><h3>Drinks</h3><span>From R19</span></button>
+        <button class="card rv" type="button" data-menu="sweet" aria-haspopup="dialog"><div class="arch"><img src="images/waffles.jpg" alt="" loading="lazy"></div><h3>Waffles &amp; sweets</h3><span>From R10</span></button>
+        <button class="card rv" type="button" data-menu="breakfast" aria-haspopup="dialog"><div class="arch"><img src="images/breakfast.jpg" alt="" loading="lazy"></div><h3>Breakfast &amp; meals</h3><span>From R35</span></button>
+      </div>
+      <button class="btn" type="button" data-menu="breakfast" aria-haspopup="dialog">Open full menu</button>
+    </div>
+  </section>
+
+  <section class="sec gal on-dark" id="gallery" aria-labelledby="gal-title">
+    <div class="wrap">
+      <div class="gal-top">
+        <h2 id="gal-title">A look <em>inside.</em></h2>
+        <div class="gal-ctrl">
+          <button class="round" id="gPrev" type="button" aria-label="Previous photos"><span aria-hidden="true">←</span></button>
+          <button class="round" id="gPlay" type="button" aria-label="Pause auto-scroll"><span aria-hidden="true">❚❚</span></button>
+          <button class="round" id="gNext" type="button" aria-label="Next photos"><span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </div>
+    <div class="row" id="row" role="region" tabindex="0" aria-label="Photo gallery. Scroll sideways to see more photos."></div>
+    <div class="wrap">
+      <div class="gal-bar" aria-hidden="true"><i id="gBar"></i></div>
+      <p class="small gal-hint">Drag, scroll or select a photo to enlarge</p>
+    </div>
+  </section>
+
+  <section class="sec reviews" id="reviews" aria-labelledby="rev-title">
+    <div class="wrap">
+      <div class="rev-head">
+        <p class="small rv">Kind words</p>
+        <h2 id="rev-title">What our guests <em>are saying.</em></h2>
+        <p class="lead rv" id="rev-summary" aria-live="polite">No reviews yet.</p>
+      </div>
+
+      <div class="rev-grid">
+        <div class="rev-col rv" data-rv="left">
+          <h3 class="rev-sub">Recent reviews</h3>
+          <ul class="rev-list" id="revList" aria-label="Guest reviews"></ul>
+        </div>
+
+        <form class="rev-form rv" data-rv="right" id="revForm" novalidate>
+          <h3 class="rev-sub">Leave a review</h3>
+
+          <fieldset class="stars" id="stars">
+            <legend>Your rating <span class="req">(required)</span></legend>
+            <div class="star-row">
+              <input type="radio" name="rating" id="r1" value="1"><label for="r1"><span class="sr-only">1 star</span><span aria-hidden="true">★</span></label>
+              <input type="radio" name="rating" id="r2" value="2"><label for="r2"><span class="sr-only">2 stars</span><span aria-hidden="true">★</span></label>
+              <input type="radio" name="rating" id="r3" value="3"><label for="r3"><span class="sr-only">3 stars</span><span aria-hidden="true">★</span></label>
+              <input type="radio" name="rating" id="r4" value="4"><label for="r4"><span class="sr-only">4 stars</span><span aria-hidden="true">★</span></label>
+              <input type="radio" name="rating" id="r5" value="5"><label for="r5"><span class="sr-only">5 stars</span><span aria-hidden="true">★</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="rName">Your name <span class="req">(required)</span></label>
+            <input id="rName" name="name" type="text" maxlength="40" autocomplete="name" required aria-describedby="rName-err">
+            <p class="err" id="rName-err" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="rText">Your review <span class="req">(required)</span></label>
+            <textarea id="rText" name="text" rows="5" maxlength="600" required aria-describedby="rText-hint rText-err"></textarea>
+            <p class="hint" id="rText-hint">Up to 600 characters. <span id="rCount">600 left</span></p>
+            <p class="err" id="rText-err" hidden></p>
+          </div>
+
+          <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+          <p class="err" id="stars-err" hidden></p>
+          <button class="btn" type="submit">Post review</button>
+          <p class="form-msg" id="revMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec visit" id="visit" aria-labelledby="visit-title">
+    <svg class="deco d-v1" viewBox="0 0 200 420" aria-hidden="true" focusable="false"><use href="#branch"/></svg>
+    <svg class="deco d-v2" viewBox="0 0 160 260" aria-hidden="true" focusable="false"><use href="#bigleaf"/></svg>
+    <div class="wrap">
+      <div class="moon rv" data-rv="rise"><p class="small" style="align-self:center">Your table is waiting</p></div>
+      <h2 id="visit-title">Let's make <em>it a date.</em></h2>
+      <p class="rv" style="max-width:26rem;margin:0 auto">Drop by, make a booking or get in touch. We would love to hear from you.</p>
+      <div class="info" data-stagger>
+        <div class="rv"><h3 class="small">Find us</h3><p>12 Example Street<br>Rosebank, Johannesburg</p></div>
+        <div class="rv"><h3 class="small">Hours</h3><p>Tue – Fri 08:00 – 21:00<br>Sat – Sun 08:00 – 22:00<br>Mon Closed</p><span class="badge" id="badge" role="status"><i aria-hidden="true"></i><b></b></span></div>
+        <div class="rv"><h3 class="small">Say hello</h3><p><a href="tel:+27110000000">+27 11 000 0000</a><br><a href="mailto:hello@gardenscafe.co.za">hello@gardenscafe.co.za</a></p></div>
+      </div>
+      <a class="btn" href="https://wa.me/27110000000?text=Hi%20Gardens%20Cafe%2C%20I%27d%20like%20to%20book%20a%20table." target="_blank" rel="noopener noreferrer">Book on WhatsApp<span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+  </section>
+</main>
+
+<footer><a href="#top">Gardens Cafe</a><span>© <span id="yr">2026</span> Gardens Cafe. Preview template.</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt" hidden>
+  <div class="panel">
+    <button class="x" type="button" aria-label="Close menu"><span aria-hidden="true">✕</span></button>
+    <h3 id="mt">Our menu</h3>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Menu categories"></div>
+    <div class="list" id="list" role="tabpanel" tabindex="0"></div>
+    <p class="foot">Our kitchen handles nuts, dairy, gluten &amp; other allergens. Seasonal availability applies. Prices include VAT and may change. E&amp;OE.</p>
+  </div>
+</div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden><button class="x" type="button" aria-label="Close photo"><span aria-hidden="true">✕</span></button><img alt=""></div>
+</body>
+</html>
